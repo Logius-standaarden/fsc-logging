@@ -2,7 +2,7 @@
 
 ## Log record {#log_record}
 
-A log record MUST contain the following fields:
+The interface of a log record MUST implement the following fields:
 
 | Field             | Type    | Mandatory? |
 |-------------------|---------|------------|
@@ -16,6 +16,8 @@ A log record MUST contain the following fields:
 | `additional_data` | object  | optional   |
 | `trace_id`        | 16 byte | optional   |
 | `span_id`         | 8 byte  | optional   |
+
+If a field is optional, it's value MAY be empty.
 
 <div class="note">
   
